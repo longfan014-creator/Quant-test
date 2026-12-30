@@ -1,0 +1,59 @@
+[project]
+name = "quant-lab"
+version = "0.1.0"
+description = "Dual-market quantitative research, NautilusTrader backtesting, and paper trading lab (Crypto + A-Share ETF)"
+authors = [
+    { name = "long fan" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "aiohttp>=3.12",
+    "akshare>=1.20.76",
+    "ccxt>=4.5.96",
+    "duckdb>=2.0.1",
+    "lightgbm==4.6.0",
+    "matplotlib>=3.11.2",
+    "nautilus-trader>=1.231.0",
+    "pandas>=3.1.2",
+    "psutil>=6.0",
+    "pyarrow>=26.0.1",
+    "rich>=15.0.0",
+    "requests>=2.32",
+    "scipy>=1.18.1",
+    "fastapi>=0.168.1",
+    "uvicorn>=0.58.0",
+]
+
+[project.scripts]
+ql-desk = "quant_lab.runners.desk:main"
+ql-fetch = "quant_lab.runners.fetch_data:main"
+ql-bt-crypto = "quant_lab.runners.backtest_crypto:main"
+ql-bt-etf = "quant_lab.runners.backtest_etf:main"
+ql-paper-crypto = "quant_lab.runners.paper_crypto:main"
+ql-paper-futures = "quant_lab.runners.paper_futures:main"
+ql-etf-signal = "quant_lab.runners.etf_daily_signal:main"
+ql-daily-brief = "quant_lab.runners.daily_brief:main"
+ql-hithink-probe = "quant_lab.runners.hithink_probe:main"
+ql-hithink-collect = "quant_lab.runners.hithink_collect:main"
+ql-paper-check = "quant_lab.runners.paper_check:main"
+ql-audit = "quant_lab.runners.audit_baselines:main"
+ql-research-data = "quant_lab.data.research_data:main"
+ql-futures = "quant_lab.runners.futures_lab:main"
+ql-futures-audit = "quant_lab.runners.audit_futures_cta:main"
+ql-exit-audit = "quant_lab.runners.exit_audit:main"
+ql-futures-carver = "quant_lab.runners.futures_carver_lab:main"
+ql-factors = "quant_lab.runners.factor_lab:main"
+ql-factors-defensive = "quant_lab.runners.factor_defensive:main"
+ql-portfolio = "quant_lab.runners.portfolio_lab:main"
+ql-portfolio-upgrade = "quant_lab.runners.global_portfolio_lab:main"
+ql-record-execution = "quant_lab.runners.record_execution:main"
+ql-execution-lab = "quant_lab.runners.execution_lab:main"
+
+[build-system]
+requires = ["uv_build>=0.12.23,<0.13.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "httpx2>=2.18.1",
+]

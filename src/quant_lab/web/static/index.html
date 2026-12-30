@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>QL Desk · 量化看盘台</title>
+  <link rel="icon" href="/static/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/static/styles.css">
+  <script src="/static/vendor/echarts.min.js" defer></script>
+  <script src="/static/vendor/lightweight-charts.standalone.production.js" defer></script>
+  <script type="module" src="/static/app.js"></script>
+</head>
+<body>
+  <header><div class="wrap top">
+    <div class="brand"><img width="34" height="34" src="/static/logo.svg" alt="">QL Desk</div>
+    <nav aria-label="主导航"></nav>
+    <div class="tools"><span class="local"><i class="lamp"></i>本地运行</span>
+      <button id="colors" aria-label="切换涨跌配色"></button>
+    </div>
+  </div></header>
+  <main class="wrap">
+    <div class="heading">
+      <div class="line"><h1></h1><span class="tag">模拟盘</span><span id="stamp"></span></div>
+      <div class="line">
+        <button id="refresh" title="刷新本地数据" aria-label="刷新本地数据"></button>
+        <button class="primary" id="tasks"></button>
+      </div>
+    </div>
+    <div id="view"></div>
+    <footer><span>QL Desk　/　双腿模拟交易</span><span>北京时间 UTC+8</span></footer>
+  </main>
+  <dialog id="modal">
+    <div class="spread"><h2>同步任务</h2><button id="close" aria-label="关闭">×</button></div>
+    <p>每次仅运行一项任务。关闭窗口后，任务会在后台继续。</p>
+    <div id="jobs"></div><div id="state"></div><pre id="logs"></pre>
+  </dialog>
+  <div id="toast" role="status" hidden></div>
+</body>
+</html>
