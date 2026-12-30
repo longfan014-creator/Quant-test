@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+*.pyc
+data/
+.env
+.env.*
+!.env.example
+.obsidian/
+TRADING_JOURNAL.md
+*.duckdb
+*.duckdb.wal
+*.log
+*.err
+reports/etf_paper/nav.csv
+reports/etf_paper/live_*.txt
