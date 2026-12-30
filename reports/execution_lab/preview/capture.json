@@ -1,0 +1,38 @@
+{
+  "run_id": "20261214T161937Z-44672c1f",
+  "state": "preview",
+  "errors": 0,
+  "start_ms": 1797265177731,
+  "end_ms": 1797265599957,
+  "span_seconds": 422.226,
+  "missing_normal_qty": 0,
+  "ignored_qty_btc": 0.0,
+  "gaps": 0,
+  "aggTrade": {
+    "rows": 10637,
+    "local_minus_event_p50_ms": 343.0,
+    "local_minus_event_p99_ms": 552.0
+  },
+  "depth5": {
+    "rows": 4074,
+    "local_minus_event_p50_ms": 340.0,
+    "local_minus_event_p99_ms": 524.7799999999997
+  },
+  "depth20": {
+    "rows": 4099,
+    "local_minus_event_p50_ms": 345.0,
+    "local_minus_event_p99_ms": 546.1399999999999
+  },
+  "start_cn": "2026-12-15T00:19:37.731000+08:00",
+  "end_cn": "2026-12-15T00:26:39.957000+08:00",
+  "config": {
+    "quantity": 5000,
+    "latency_ms": 50,
+    "maker_bps": 2.0,
+    "taker_bps": 5.0,
+    "queue_multiple": 1,
+    "obi_limit": 0.2,
+    "rest_ms": 15000,
+    "cancel_ack_ms": 250
+  }
+}

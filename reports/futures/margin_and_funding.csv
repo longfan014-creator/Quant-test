@@ -1,0 +1,4 @@
+strategy,positive_entries,negative_entries,liquidations,net_funding_usdt,mark_gap_exits,absent_mark_bars
+long_short_futures_cta,226,194,0,-8273.408772108487,0,0
+funding_carry_original,0,22,5,8253.85084792777,0,0
+funding_basis_carry,0,154,0,9860.41035692517,0,0

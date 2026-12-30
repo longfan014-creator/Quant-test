@@ -1,0 +1,26 @@
+{
+  "is_sensitivity": {
+    "grid_cases": 25,
+    "grid_positive_sharpe": 25,
+    "grid_sharpe_min": 0.30263786620751665,
+    "grid_sharpe_median": 0.7169299585306058,
+    "grid_sharpe_max": 1.3801112182211623,
+    "default_is_sharpe": 0.7907471199775082,
+    "neighborhood_sharpe_min": 0.3403367450697614,
+    "neighborhood_sharpe_max": 1.3801112182211623
+  },
+  "monte_carlo": {
+    "seed": 42,
+    "trials": 100,
+    "distinct_offsets": 100,
+    "observed_oos_sharpe": 0.963780069253118,
+    "random_median_sharpe": -0.06306141311522939,
+    "random_sharpe_p05": -1.9504785698099094,
+    "random_sharpe_p95": 1.2825462062657433,
+    "random_sharpe_max": 4.317676162734104,
+    "exceedances": 9,
+    "empirical_one_sided_tail": 0.09900990099009901,
+    "oos_fills_random_median": 380.0,
+    "oos_fills_observed": 296
+  }
+}

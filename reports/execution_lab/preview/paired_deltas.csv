@@ -1,0 +1,2 @@
+window,start_cn,segment,paired_complete,obi_minus_taker_shortfall_bps,obi_minus_taker_no_fee_is_bps,obi_minus_taker_fee_bps,obi_minus_taker_shortfall_usdt,obi_minus_twap_shortfall_bps,obi_minus_twap_no_fee_is_bps,obi_minus_twap_fee_bps,obi_minus_twap_shortfall_usdt
+1,2026-12-15T00:20:00+08:00,first_hour,True,-13.632976639509195,-13.026992719647108,-0.6059839198620853,-321.6608815499878,0.5645223989246091,1.1634111168684385,-0.5988887179438276,13.319524950006866

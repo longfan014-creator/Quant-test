@@ -1,0 +1,89 @@
+{
+  "title": "A-Share & Cross-Border Multi-Asset ETF Rotation (NautilusTrader | hfq | 100-lot)",
+  "oos_split": "2024-07-01",
+  "metrics": {
+    "full": {
+      "label": "Strategy (Full)",
+      "start_date": "2019-01-02",
+      "end_date": "2026-12-09",
+      "days": 2898,
+      "total_return_pct": 134.8,
+      "cagr_pct": 11.36,
+      "ann_vol_pct": 15.88,
+      "sharpe_daily": 0.785,
+      "sortino_daily": 0.9,
+      "calmar": 0.656,
+      "max_drawdown_pct": -17.31,
+      "max_dd_duration_days": 875,
+      "final_equity": 1173975.3
+    },
+    "in_sample": {
+      "label": "Strategy (IS)",
+      "start_date": "2019-01-02",
+      "end_date": "2024-06-28",
+      "days": 2004,
+      "total_return_pct": 66.66,
+      "cagr_pct": 9.76,
+      "ann_vol_pct": 13.94,
+      "sharpe_daily": 0.766,
+      "sortino_daily": 0.859,
+      "calmar": 0.564,
+      "max_drawdown_pct": -17.31,
+      "max_dd_duration_days": 875,
+      "final_equity": 833303.88
+    },
+    "out_of_sample": {
+      "label": "Strategy (OOS)",
+      "start_date": "2024-07-01",
+      "end_date": "2026-12-09",
+      "days": 891,
+      "total_return_pct": 41.08,
+      "cagr_pct": 15.15,
+      "ann_vol_pct": 19.56,
+      "sharpe_daily": 0.846,
+      "sortino_daily": 1.013,
+      "calmar": 0.928,
+      "max_drawdown_pct": -16.33,
+      "max_dd_duration_days": 176,
+      "final_equity": 1173975.3
+    },
+    "benchmark_full": {
+      "label": "CSI 300 ETF (510300) (Full)",
+      "start_date": "2019-01-02",
+      "end_date": "2026-12-09",
+      "days": 2898,
+      "total_return_pct": 50.62,
+      "cagr_pct": 5.3,
+      "ann_vol_pct": 17.06,
+      "sharpe_daily": 0.4,
+      "sortino_daily": 0.569,
+      "calmar": 0.138,
+      "max_drawdown_pct": -38.45,
+      "max_dd_duration_days": 2120,
+      "final_equity": 753076.29
+    },
+    "benchmark_oos": {
+      "label": "CSI 300 ETF (510300) (OOS)",
+      "start_date": "2024-07-01",
+      "end_date": "2026-12-09",
+      "days": 891,
+      "total_return_pct": 18.68,
+      "cagr_pct": 7.27,
+      "ann_vol_pct": 16.79,
+      "sharpe_daily": 0.517,
+      "sortino_daily": 0.709,
+      "calmar": 0.384,
+      "max_drawdown_pct": -18.96,
+      "max_dd_duration_days": 313,
+      "final_equity": 753076.29
+    }
+  },
+  "trade_summary": {
+    "trades": 113,
+    "win_rate_pct": 61.06,
+    "profit_factor": 2.06,
+    "avg_pnl": 5917.34,
+    "filled_orders": 402,
+    "rebalances": 187
+  }
+}

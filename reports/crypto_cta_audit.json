@@ -1,0 +1,88 @@
+{
+  "title": "Crypto Multi-Asset Trend CTA (BTC/ETH/SOL 4h | NautilusTrader | 10 bps fee)",
+  "oos_split": "2025-07-01",
+  "metrics": {
+    "full": {
+      "label": "Strategy (Full)",
+      "start_date": "2023-01-01",
+      "end_date": "2026-12-09",
+      "days": 1438,
+      "total_return_pct": 96.6,
+      "cagr_pct": 18.73,
+      "ann_vol_pct": 19.8,
+      "sharpe_daily": 0.965,
+      "sortino_daily": 1.068,
+      "calmar": 0.688,
+      "max_drawdown_pct": -27.25,
+      "max_dd_duration_days": 428,
+      "final_equity": 196603.28
+    },
+    "in_sample": {
+      "label": "Strategy (IS)",
+      "start_date": "2023-01-01",
+      "end_date": "2025-06-30",
+      "days": 911,
+      "total_return_pct": 91.36,
+      "cagr_pct": 29.72,
+      "ann_vol_pct": 20.79,
+      "sharpe_daily": 1.354,
+      "sortino_daily": 1.569,
+      "calmar": 1.962,
+      "max_drawdown_pct": -15.15,
+      "max_dd_duration_days": 250,
+      "final_equity": 191362.38
+    },
+    "out_of_sample": {
+      "label": "Strategy (OOS)",
+      "start_date": "2025-07-01",
+      "end_date": "2026-12-09",
+      "days": 526,
+      "total_return_pct": 4.45,
+      "cagr_pct": 3.07,
+      "ann_vol_pct": 17.91,
+      "sharpe_daily": 0.257,
+      "sortino_daily": 0.258,
+      "calmar": 0.113,
+      "max_drawdown_pct": -27.25,
+      "max_dd_duration_days": 428,
+      "final_equity": 196603.28
+    },
+    "benchmark_full": {
+      "label": "BTC Buy & Hold (Full)",
+      "start_date": "2023-01-01",
+      "end_date": "2026-12-09",
+      "days": 1438,
+      "total_return_pct": 190.72,
+      "cagr_pct": 31.14,
+      "ann_vol_pct": 47.98,
+      "sharpe_daily": 0.804,
+      "sortino_daily": 1.205,
+      "calmar": 0.475,
+      "max_drawdown_pct": -65.55,
+      "max_dd_duration_days": 428,
+      "final_equity": 290715.4
+    },
+    "benchmark_oos": {
+      "label": "BTC Buy & Hold (OOS)",
+      "start_date": "2025-07-01",
+      "end_date": "2026-12-09",
+      "days": 526,
+      "total_return_pct": -54.2,
+      "cagr_pct": -41.86,
+      "ann_vol_pct": 45.58,
+      "sharpe_daily": -0.958,
+      "sortino_daily": -1.241,
+      "calmar": -0.639,
+      "max_drawdown_pct": -65.55,
+      "max_dd_duration_days": 428,
+      "final_equity": 290715.4
+    }
+  },
+  "trade_summary": {
+    "trades": 227,
+    "win_rate_pct": 36.56,
+    "profit_factor": 1.46,
+    "avg_pnl": 425.57,
+    "filled_orders": 454
+  }
+}

@@ -1,0 +1,9 @@
+symbol,first_verified_utc,bars,median_daily_turnover_usdt_proxy,archive
+BTCUSDT,2022-12-01 00:00:00+00:00,186,4984711781.805901,https://data.binance.vision/data/futures/um/monthly/klines/BTCUSDT/4h/BTCUSDT-4h-2022-12.zip
+ETHUSDT,2022-12-01 00:00:00+00:00,186,4913983802.28405,https://data.binance.vision/data/futures/um/monthly/klines/ETHUSDT/4h/ETHUSDT-4h-2022-12.zip
+SOLUSDT,2022-12-01 00:00:00+00:00,186,193742789.86999997,https://data.binance.vision/data/futures/um/monthly/klines/SOLUSDT/4h/SOLUSDT-4h-2022-12.zip
+BNBUSDT,2022-12-01 00:00:00+00:00,186,395071645.46459997,https://data.binance.vision/data/futures/um/monthly/klines/BNBUSDT/4h/BNBUSDT-4h-2022-12.zip
+XRPUSDT,2022-12-01 00:00:00+00:00,186,398816785.0014299,https://data.binance.vision/data/futures/um/monthly/klines/XRPUSDT/4h/XRPUSDT-4h-2022-12.zip
+DOGEUSDT,2022-12-01 00:00:00+00:00,186,709200484.5974901,https://data.binance.vision/data/futures/um/monthly/klines/DOGEUSDT/4h/DOGEUSDT-4h-2022-12.zip
+LINKUSDT,2022-12-01 00:00:00+00:00,186,205539443.84717,https://data.binance.vision/data/futures/um/monthly/klines/LINKUSDT/4h/LINKUSDT-4h-2022-12.zip
+AVAXUSDT,2022-12-01 00:00:00+00:00,186,91172682.603,https://data.binance.vision/data/futures/um/monthly/klines/AVAXUSDT/4h/AVAXUSDT-4h-2022-12.zip

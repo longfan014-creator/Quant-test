@@ -1,0 +1,5 @@
+,legacy_spot_cta,long_short_futures_cta,funding_carry_original,funding_basis_carry
+legacy_spot_cta,1.0,0.6076885383802245,,0.05091810095053669
+long_short_futures_cta,0.6076885383802245,1.0,,0.00014453800640570327
+funding_carry_original,,,,
+funding_basis_carry,0.05091810095053669,0.00014453800640570327,,1.0

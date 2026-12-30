@@ -1,0 +1,35 @@
+{
+  "sensitivity": {
+    "cases": 25,
+    "positive_cases": 25,
+    "grid_min": 0.3315897578330347,
+    "grid_max": 0.5082060310880502,
+    "grid_median": 0.42847018954000754,
+    "default": 0.4367767510360174,
+    "local_min": 0.3315897578330347,
+    "local_max": 0.4729473924308102
+  },
+  "monte_carlo": {
+    "seed": 42,
+    "trials": 100,
+    "exceedances": 15,
+    "observed": 1.144284445595555,
+    "median": -0.29621155075825123,
+    "p95": 2.940497407129599,
+    "empirical_one_sided_p": 0.15841584158415842
+  },
+  "promotion": {
+    "passed": false,
+    "checks": {
+      "zero_liquidations_at_all_costs": false,
+      "oos_turnover_not_higher": true,
+      "oos_2x_cagr_at_least_5_pct": true,
+      "random_shift_p_below_0_05": false
+    },
+    "full_sample_liquidations_max_by_segment": 1,
+    "candidate_oos_annual_turnover_pct": 1797.2520319897246,
+    "baseline_oos_annual_turnover_pct": 5687.193628406559,
+    "oos_2x_cagr_pct": 24.325451503194873,
+    "empirical_one_sided_p": 0.15841584158415842
+  }
+}

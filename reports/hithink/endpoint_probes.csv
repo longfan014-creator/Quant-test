@@ -1,0 +1,48 @@
+﻿endpoint,requested,outcome,http,code,verified_period,fields
+valuation_snapshot,snapshot,current_snapshot,200,0,,"item, item.name, item.pb_mrq, item.pcf_ttm, item.pe_mrq, item.pe_ttm, item.ps_ttm, item.thscode, item.ticker, timestamp, total"
+financial_indicators,2026-3,verified_report_value,200,0,2026-3,"abilities, abilities.ability, abilities.indicators, indicators.index_id, indicators.value, report, thscode"
+financial_indicators,2025-4,verified_report_value,200,0,2025-4,"abilities, abilities.ability, abilities.indicators, indicators.index_id, indicators.value, report, thscode"
+financial_indicators,2024-2,verified_report_value,200,0,2024-2,"abilities, abilities.ability, abilities.indicators, indicators.index_id, indicators.value, report, thscode"
+financial_indicators,2021-1,verified_report_value,200,0,2021-1,"abilities, abilities.ability, abilities.indicators, indicators.index_id, indicators.value, report, thscode"
+financial_indicators,2020-1,verified_report_value,200,0,2020-1,"abilities, abilities.ability, abilities.indicators, indicators.index_id, indicators.value, report, thscode"
+financial_indicators,2018-4,verified_report_value,200,0,2018-4,"abilities, abilities.ability, abilities.indicators, indicators.index_id, indicators.value, report, thscode"
+limit-up-pool,2026-12-14,verified_sample,200,0,2026-12-14,"item, item.continue_day_cnt, item.continue_day_text, item.is_new, item.is_st, item.last_price, item.limit_up_reason, item.limit_up_time, item.max_seal_money, item.name, item.open_times, item.price_change_ratio_pct, item.seal_money, item.thscode, item.ticker, pagination, pagination.page, pagination.pages, pagination.size, pagination.total, timestamp"
+limit-break-pool,2026-12-14,verified_sample,200,0,2026-12-14,"item, item.first_seal_time, item.last_price, item.last_seal_time, item.name, item.open_times, item.price_change_ratio_pct, item.thscode, item.ticker, item.turnover, item.turnover_ratio_pct, pagination, pagination.page, pagination.pages, pagination.size, pagination.total, timestamp"
+limit-down-pool,2026-12-14,verified_sample,200,0,2026-12-14,"item, item.first_limit_time, item.last_limit_time, item.last_price, item.name, item.price_change_ratio_pct, item.thscode, item.ticker, item.turnover_ratio_pct, pagination, pagination.page, pagination.pages, pagination.size, pagination.total, timestamp"
+dragon-tiger-list,2026-12-14,verified_sample,200,0,2026-12-14,"board_type, count, hot_money_items, stock_count, stock_items, stock_items.buy_value, stock_items.change, stock_items.concept_list, stock_items.hot_money_net_value, stock_items.hot_rank, stock_items.limit_reason, stock_items.name, stock_items.net_rate, stock_items.net_value, stock_items.org_buy_num, stock_items.org_net_rate, stock_items.org_net_value, stock_items.org_sell_num, stock_items.range_days, stock_items.sell_value, stock_items.thscode, stock_items.ticker, timestamp, trade_date"
+dragon-tiger-stock-institution,2026-12-14,verified_sample,200,0,2026-12-14,"item, item.buy_departments, item.end_date, item.org_buy_num, item.org_buy_value, item.org_net_rate, item.org_net_value, item.org_sell_num, item.org_sell_value, item.range_days, item.sell_departments, item.start_date, thscode, trade_date"
+limit-up-pool,2026-12-11,response_period_mismatch,200,0,,"item, item.continue_day_cnt, item.continue_day_text, item.is_new, item.is_st, item.last_price, item.limit_up_reason, item.limit_up_time, item.max_seal_money, item.name, item.open_times, item.price_change_ratio_pct, item.seal_money, item.thscode, item.ticker, pagination, pagination.page, pagination.pages, pagination.size, pagination.total, timestamp"
+limit-break-pool,2026-12-11,response_period_mismatch,200,0,,"item, item.first_seal_time, item.last_price, item.last_seal_time, item.name, item.open_times, item.price_change_ratio_pct, item.thscode, item.ticker, item.turnover, item.turnover_ratio_pct, pagination, pagination.page, pagination.pages, pagination.size, pagination.total, timestamp"
+limit-down-pool,2026-12-11,response_period_mismatch,200,0,,"item, item.first_limit_time, item.last_limit_time, item.last_price, item.name, item.price_change_ratio_pct, item.thscode, item.ticker, item.turnover_ratio_pct, pagination, pagination.page, pagination.pages, pagination.size, pagination.total, timestamp"
+dragon-tiger-list,2026-12-11,verified_sample,200,0,2026-12-11,"board_type, count, hot_money_items, stock_count, stock_items, stock_items.buy_value, stock_items.change, stock_items.concept_list, stock_items.hot_money_net_value, stock_items.hot_rank, stock_items.limit_reason, stock_items.name, stock_items.net_rate, stock_items.net_value, stock_items.org_buy_num, stock_items.org_net_rate, stock_items.org_net_value, stock_items.org_sell_num, stock_items.range_days, stock_items.sell_value, stock_items.thscode, stock_items.ticker, timestamp, trade_date"
+dragon-tiger-stock-institution,2026-12-11,verified_sample,200,0,2026-12-11,"item, item.buy_departments, item.end_date, item.org_buy_num, item.org_buy_value, item.org_net_rate, item.org_net_value, item.org_sell_num, item.org_sell_value, item.range_days, item.sell_departments, item.start_date, thscode, trade_date"
+limit-up-pool,2026-09-15,response_period_mismatch,200,0,,"item, item.continue_day_cnt, item.continue_day_text, item.is_new, item.is_st, item.last_price, item.limit_up_reason, item.limit_up_time, item.max_seal_money, item.name, item.open_times, item.price_change_ratio_pct, item.seal_money, item.thscode, item.ticker, pagination, pagination.page, pagination.pages, pagination.size, pagination.total, timestamp"
+limit-break-pool,2026-09-15,response_period_mismatch,200,0,,"item, item.first_seal_time, item.last_price, item.last_seal_time, item.name, item.open_times, item.price_change_ratio_pct, item.thscode, item.ticker, item.turnover, item.turnover_ratio_pct, pagination, pagination.page, pagination.pages, pagination.size, pagination.total, timestamp"
+limit-down-pool,2026-09-15,response_period_mismatch,200,0,,"item, item.first_limit_time, item.last_limit_time, item.last_price, item.name, item.price_change_ratio_pct, item.thscode, item.ticker, item.turnover_ratio_pct, pagination, pagination.page, pagination.pages, pagination.size, pagination.total, timestamp"
+dragon-tiger-list,2026-09-15,verified_sample,200,0,2026-09-15,"board_type, count, hot_money_items, stock_count, stock_items, stock_items.buy_value, stock_items.change, stock_items.concept_list, stock_items.hot_money_net_value, stock_items.hot_rank, stock_items.limit_reason, stock_items.name, stock_items.net_rate, stock_items.net_value, stock_items.org_buy_num, stock_items.org_net_rate, stock_items.org_net_value, stock_items.org_sell_num, stock_items.range_days, stock_items.sell_value, stock_items.thscode, stock_items.ticker, timestamp, trade_date"
+dragon-tiger-stock-institution,2026-09-15,verified_sample,200,0,2026-09-15,"item, item.buy_departments, item.end_date, item.org_buy_num, item.org_buy_value, item.org_net_rate, item.org_net_value, item.org_sell_num, item.org_sell_value, item.range_days, item.sell_departments, item.start_date, thscode, trade_date"
+limit-up-pool,2025-12-12,response_period_mismatch,200,0,,"item, item.continue_day_cnt, item.continue_day_text, item.is_new, item.is_st, item.last_price, item.limit_up_reason, item.limit_up_time, item.max_seal_money, item.name, item.open_times, item.price_change_ratio_pct, item.seal_money, item.thscode, item.ticker, pagination, pagination.page, pagination.pages, pagination.size, pagination.total, timestamp"
+limit-break-pool,2025-12-12,response_period_mismatch,200,0,,"item, item.first_seal_time, item.last_price, item.last_seal_time, item.name, item.open_times, item.price_change_ratio_pct, item.thscode, item.ticker, item.turnover, item.turnover_ratio_pct, pagination, pagination.page, pagination.pages, pagination.size, pagination.total, timestamp"
+limit-down-pool,2025-12-12,response_period_mismatch,200,0,,"item, item.first_limit_time, item.last_limit_time, item.last_price, item.name, item.price_change_ratio_pct, item.thscode, item.ticker, item.turnover_ratio_pct, pagination, pagination.page, pagination.pages, pagination.size, pagination.total, timestamp"
+dragon-tiger-list,2025-12-12,provider_error,200,1003,,
+dragon-tiger-stock-institution,2025-12-12,provider_error,200,1003,,
+limit-up-pool,2024-07-01,provider_error,200,1002,,
+limit-break-pool,2024-07-01,provider_error,200,1002,,
+limit-down-pool,2024-07-01,provider_error,200,1002,,
+dragon-tiger-list,2024-07-01,provider_error,200,1003,,
+dragon-tiger-stock-institution,2024-07-01,provider_error,200,1003,,
+limit-up-pool,2023-01-03,provider_error,200,1002,,
+limit-break-pool,2023-01-03,provider_error,200,1002,,
+limit-down-pool,2023-01-03,provider_error,200,1002,,
+dragon-tiger-list,2023-01-03,provider_error,200,1003,,
+dragon-tiger-stock-institution,2023-01-03,provider_error,200,1003,,
+limit-up-pool,2021-01-27,provider_error,200,1002,,
+limit-break-pool,2021-01-27,provider_error,200,1002,,
+limit-down-pool,2021-01-27,provider_error,200,1002,,
+dragon-tiger-list,2021-01-27,provider_error,200,1003,,
+dragon-tiger-stock-institution,2021-01-27,provider_error,200,1003,,
+limit-up-pool,2019-03-01,response_period_mismatch,200,0,,"item, pagination, pagination.page, pagination.pages, pagination.size, pagination.total, timestamp"
+limit-break-pool,2019-03-01,provider_error,200,1002,,
+limit-down-pool,2019-03-01,provider_error,200,1002,,
+dragon-tiger-list,2019-03-01,provider_error,200,1003,,
+dragon-tiger-stock-institution,2019-03-01,provider_error,200,1003,,

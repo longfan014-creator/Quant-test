@@ -1,0 +1,5 @@
+window,start_cn,segment,start_ms,status,reason
+1,2026-12-15T00:20:00+08:00,first_hour,1797265200000,complete,
+2,2026-12-15T00:25:00+08:00,first_hour,1797265500000,complete,
+3,2026-12-15T00:30:00+08:00,first_hour,1797265800000,excluded,depth5_rx gap at 1797265913937
+4,2026-12-15T00:35:00+08:00,first_hour,1797266100000,complete,

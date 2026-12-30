@@ -1,0 +1,7 @@
+segment,strategy,forecast_rank_ic,rank_ic_windows
+IS,equal_rank,-0.010033233605999599,82
+IS,relative_ridge,-0.06985308161159662,82
+IS,relative_shallow_lightgbm,-0.07216009828037903,82
+OOS,equal_rank,0.00145188732639046,58
+OOS,relative_ridge,-0.02734893074337433,58
+OOS,relative_shallow_lightgbm,-0.0031291660748309184,58

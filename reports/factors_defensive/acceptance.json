@@ -1,0 +1,15 @@
+{
+  "primary": "relative_ridge",
+  "risk_off_breadth": 0.4,
+  "block_days": 20,
+  "bootstrap_draws": 2000,
+  "positive_rank_ic_in_both": [],
+  "passed": false,
+  "checks": {
+    "strict_label_exits": true,
+    "is_drawdown_within_25_pct": false,
+    "at_least_two_positive_rank_ic_both_periods": false,
+    "positive_net_in_both_periods": false,
+    "significant_sharpe_gain_in_both_periods": false
+  }
+}

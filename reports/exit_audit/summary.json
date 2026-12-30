@@ -1,0 +1,119 @@
+{
+  "passed": false,
+  "baseline": "baseline_full_exit",
+  "frozen_daily_exact": true,
+  "frozen_daily_rows": 1430,
+  "max_abs_daily_error": 0.0,
+  "entry_times_identical": true,
+  "baseline_changed": false,
+  "is_prefix_exact_1x": true,
+  "start": "2023-01-02",
+  "split": "2025-07-01T00:00:00+00:00",
+  "end_exclusive": "2026-12-01T00:00:00+00:00",
+  "thresholds_R": {
+    "baseline_full_exit": null,
+    "partial_tp_1_5R": 1.5,
+    "partial_tp_2_0R": 2.0
+  },
+  "policy": "Both costs: zero liquidations and no lower IS/OOS Sharpe or Calmar. At 1x at least one gain >= 0.05.",
+  "min_absolute_improvement": 0.05,
+  "candidates": {
+    "partial_tp_1_5R": {
+      "passed": false,
+      "failed_checks": [
+        "IS_1x sharpe_daily",
+        "IS_1x calmar",
+        "OOS_1x sharpe_daily",
+        "OOS_1x calmar",
+        "IS_2x sharpe_daily",
+        "IS_2x calmar",
+        "OOS_2x sharpe_daily",
+        "OOS_2x calmar",
+        "no material 1x gain"
+      ],
+      "delta_vs_baseline": {
+        "IS_1x": {
+          "sharpe_daily": -0.041931424776928905,
+          "calmar": -0.12044946176209148
+        },
+        "OOS_1x": {
+          "sharpe_daily": -0.1781441179993687,
+          "calmar": -0.32512353261618265
+        },
+        "IS_2x": {
+          "sharpe_daily": -0.0721821394053287,
+          "calmar": -0.18090166459945511
+        },
+        "OOS_2x": {
+          "sharpe_daily": -0.19371926385606397,
+          "calmar": -0.3030012445292114
+        }
+      }
+    },
+    "partial_tp_2_0R": {
+      "passed": false,
+      "failed_checks": [
+        "IS_1x sharpe_daily",
+        "IS_1x calmar",
+        "OOS_1x sharpe_daily",
+        "OOS_1x calmar",
+        "IS_2x sharpe_daily",
+        "IS_2x calmar",
+        "OOS_2x sharpe_daily",
+        "OOS_2x calmar",
+        "no material 1x gain"
+      ],
+      "delta_vs_baseline": {
+        "IS_1x": {
+          "sharpe_daily": -0.03270980738142926,
+          "calmar": -0.12785753807623723
+        },
+        "OOS_1x": {
+          "sharpe_daily": -0.18309837551116914,
+          "calmar": -0.32744197931235974
+        },
+        "IS_2x": {
+          "sharpe_daily": -0.054738915768355434,
+          "calmar": -0.1352889930589446
+        },
+        "OOS_2x": {
+          "sharpe_daily": -0.196201948966369,
+          "calmar": -0.30336129422934355
+        }
+      }
+    }
+  },
+  "is_diagnostics": {
+    "closed": 271,
+    "winners": 101,
+    "losing_stops_observed": 170,
+    "winners_bars_to_mfe_median": 25.0,
+    "winners_giveback_fraction": {
+      "0.25": 0.45106030500307887,
+      "0.5": 0.5906312051837167,
+      "0.75": 0.7475297569855797
+    },
+    "winners_giveback_R_median": 1.3974642294479005,
+    "post_stop_median_R": 0.4593062931532599,
+    "post_stop_above_1R_share": 0.19411764705882353,
+    "trades_below_minus_1R": 55,
+    "paired_effects": {
+      "partial_tp_1_5R": {
+        "reduced": 82,
+        "improved": 45,
+        "worsened": 37,
+        "gained_R": 20.060101463022058,
+        "lost_R": -31.8915591893756,
+        "difference_R": -11.831457726353541
+      },
+      "partial_tp_2_0R": {
+        "reduced": 57,
+        "improved": 34,
+        "worsened": 23,
+        "gained_R": 14.274647808342777,
+        "lost_R": -22.59283740370949,
+        "difference_R": -8.318189595366714
+      }
+    }
+  }
+}
